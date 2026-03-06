@@ -1,0 +1,80 @@
+---
+title: "SPO-14515: Advanced Research Methods II"
+
+format: 
+  html: 
+    toc: false
+---
+
+::: {.hero-shell}
+<div class="hero-eyebrow">SPO-14515 · University of Konstanz</div>
+
+# Advanced Research Methods II
+
+<p class="hero-lead">A seminar in the <a href="https://www.sportwissenschaft.uni-konstanz.de/en/study/master-of-science/" target="_blank">M.Sc. Sport Science for Health</a> that builds practical research competence through hands-on experimental work in the Sport Psychology Lab (SPL) and the Human Performance Research Centre (HPRC).</p>
+
+<div class="button-row">
+  <a class="btn-light" href="spl/index.qmd">Explore SPL Track</a>
+  <a class="btn-outline" href="hprc/index.qmd">Explore HPRC Track</a>
+</div>
+:::
+
+## Course At A Glance {#course-glance .section-title}
+
+<p class="section-intro">The course combines experimental design, data collection, and scientific reporting in real laboratory settings.</p>
+
+::: {.card-grid}
+::: {.info-card}
+### Focus
+
+Students develop robust study plans, implement experiments, and learn to connect methods with clear research questions.
+:::
+
+::: {.info-card}
+### Structure
+
+Two tracks (SPL and HPRC), each with practical modules and supervised implementation sessions.
+:::
+
+::: {.info-card}
+### Outcomes
+
+- Confident use of lab-specific tools
+- Better methodological reasoning
+- Reproducible analysis workflow
+:::
+:::
+
+## Typical Workflow {#workflow .section-title}
+
+::: {.timeline}
+1. Orientation and methodological framing
+2. Lab introduction and protocol planning
+3. Data acquisition in supervised sessions
+4. Basic analysis and quality checks
+5. Results interpretation and scientific reporting
+:::
+
+## Learning Environments {#learning-environments .section-title}
+
+::: {.dual-grid}
+::: {.lab-panel}
+### Sport Psychology Lab (SPL)
+
+- Behavioral and psychophysiological paradigms
+- Controlled experimental setups
+- Tooling examples: PsychoPy and grip-force protocols
+
+[Go to SPL overview](spl/index.qmd)
+:::
+
+::: {.lab-panel}
+### Human Performance Research Centre (HPRC)
+
+- Human performance testing environments
+- Movement and performance diagnostics
+- Task-specific research modules
+
+[Go to HPRC overview](hprc/index.qmd)
+:::
+:::

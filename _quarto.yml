@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "ARM-II"
+  description: "Course website of SPO-14515 'Advanced Research Methods II' in the MSc program Sport Science for Health (SS4H) at the University of Konstanz, Germany"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Experiments @SPL
+        menu:
+          - text: Overview
+            href: spl/index.qmd
+          - text: PsychoPy
+            href: spl/psychopy/index.qmd
+          - text: Grip Force
+            href: spl/gripforce/index.qmd
+      - text: Experiments @HPRC
+        menu:
+          - text: Overview
+            href: hprc/index.qmd
+          - text: Blabla 1
+            href: hprc/blabla1/index.qmd
+          - text: Blabla 2
+            href: hprc/blabla2/index.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: source
+
+execute:
+  freeze: auto
+
